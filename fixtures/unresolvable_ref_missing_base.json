@@ -1,0 +1,7 @@
+{
+  "id": "unresolvable_ref_missing_base",
+  "keywords": ["table", "base", "cube"],
+  "example_prompt": "Put a cube on top of the table base.",
+  "repair_fixture": null,
+  "response": "{\n  \"objects\": [\n    { \"id\": \"cube1\", \"type\": \"box\", \"dimensions\": { \"x\": 2, \"y\": 2, \"z\": 2 } }\n  ],\n  \"constraints\": [\n    { \"type\": \"on_top_of\", \"subject\": \"cube1\", \"reference\": \"table_base\" }\n  ]\n}"
+}

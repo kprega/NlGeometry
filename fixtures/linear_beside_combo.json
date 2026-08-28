@@ -1,0 +1,7 @@
+{
+  "id": "linear_beside_combo",
+  "keywords": ["cylinders", "tall box", "row beside"],
+  "example_prompt": "Line up 3 cylinders in a row beside a tall box.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"cyl\",\"type\":\"cylinder\",\"dimensions\":{\"radius\":0.4,\"height\":3}},{\"id\":\"tall\",\"type\":\"box\",\"dimensions\":{\"x\":1,\"y\":1,\"z\":6},\"color\":\"gray\"}],\"layouts\":[{\"id\":\"row2\",\"kind\":\"linear\",\"member\":\"cyl\",\"count\":3,\"params\":{\"spacing\":1,\"direction\":\"+y\"}}],\"constraints\":[{\"type\":\"beside\",\"subject\":\"row2\",\"reference\":\"tall\",\"direction\":\"+x\",\"gap\":1}]}"
+}

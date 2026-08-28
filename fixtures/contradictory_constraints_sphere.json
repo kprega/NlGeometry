@@ -1,0 +1,7 @@
+{
+  "id": "contradictory_constraints_sphere",
+  "keywords": ["sphere", "box b", "axis"],
+  "example_prompt": "Place a sphere on top of box a and also align it with box b on the z axis.",
+  "repair_fixture": null,
+  "response": "{\n  \"objects\": [\n    { \"id\": \"a\", \"type\": \"box\", \"dimensions\": { \"x\": 4, \"y\": 4, \"z\": 1 } },\n    { \"id\": \"b\", \"type\": \"box\", \"dimensions\": { \"x\": 4, \"y\": 4, \"z\": 1 } },\n    { \"id\": \"s\", \"type\": \"sphere\", \"dimensions\": { \"radius\": 1 } }\n  ],\n  \"constraints\": [\n    { \"type\": \"on_top_of\", \"subject\": \"s\", \"reference\": \"a\" },\n    { \"type\": \"aligned_with\", \"subject\": \"s\", \"reference\": \"b\", \"axis\": \"z\" }\n  ]\n}"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "sphere_ring_on_box",
+  "keywords": ["spheres", "circle", "centered"],
+  "example_prompt": "Arrange 6 spheres in a circle of radius 10, centered on a large flat box.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"base\",\"type\":\"box\",\"dimensions\":{\"x\":30,\"y\":30,\"z\":1},\"color\":\"gray\"},{\"id\":\"s\",\"type\":\"sphere\",\"dimensions\":{\"radius\":1}}],\"layouts\":[{\"id\":\"ring\",\"kind\":\"radial\",\"member\":\"s\",\"count\":6,\"params\":{\"radius\":10}}],\"constraints\":[{\"type\":\"at_center_of\",\"subject\":\"ring\",\"reference\":\"base\"}]}"
+}

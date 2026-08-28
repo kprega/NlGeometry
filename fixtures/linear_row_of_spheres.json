@@ -1,0 +1,7 @@
+{
+  "id": "linear_row_of_spheres",
+  "keywords": ["spheres", "spheres in a row", "5 spheres"],
+  "example_prompt": "Line up 5 spheres in a row with 1 unit of spacing.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"s\",\"type\":\"sphere\",\"dimensions\":{\"radius\":1}}],\"layouts\":[{\"id\":\"row\",\"kind\":\"linear\",\"member\":\"s\",\"count\":5,\"params\":{\"spacing\":1,\"direction\":\"+x\"}}]}"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "grid_cubes_on_box",
+  "keywords": ["grid", "cubes", "cubes on top", "box"],
+  "example_prompt": "Make a 3x3 grid of cubes on top of a box.",
+  "repair_fixture": null,
+  "response": "{\n  \"objects\": [\n    { \"id\": \"base\", \"type\": \"box\", \"dimensions\": { \"x\": 20, \"y\": 20, \"z\": 1 }, \"color\": \"gray\" },\n    { \"id\": \"cube\", \"type\": \"box\", \"dimensions\": { \"x\": 2, \"y\": 2, \"z\": 2 } }\n  ],\n  \"layouts\": [\n    { \"id\": \"grid1\", \"kind\": \"grid\", \"member\": \"cube\", \"count\": 9, \"params\": { \"rows\": 3, \"cols\": 3, \"spacing_x\": 1, \"spacing_y\": 1 } }\n  ],\n  \"constraints\": [\n    { \"type\": \"on_top_of\", \"subject\": \"grid1\", \"reference\": \"base\" }\n  ]\n}"
+}

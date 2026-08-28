@@ -1,0 +1,7 @@
+{
+  "id": "box_beside_box",
+  "keywords": ["beside", "blue", "gray"],
+  "example_prompt": "Put a blue box beside a gray box.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"a\",\"type\":\"box\",\"dimensions\":{\"x\":2,\"y\":2,\"z\":2},\"color\":\"gray\"},{\"id\":\"b\",\"type\":\"box\",\"dimensions\":{\"x\":2,\"y\":2,\"z\":2},\"color\":\"blue\"}],\"constraints\":[{\"type\":\"beside\",\"subject\":\"b\",\"reference\":\"a\",\"direction\":\"+x\",\"gap\":1}]}"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "stacked_no_scale",
+  "keywords": ["identical", "directly"],
+  "example_prompt": "Stack 4 identical boxes directly on each other.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"b\",\"type\":\"box\",\"dimensions\":{\"x\":2,\"y\":2,\"z\":2}}],\"layouts\":[{\"id\":\"tower2\",\"kind\":\"stacked\",\"member\":\"b\",\"count\":4,\"params\":{\"spacing\":0}}]}"
+}

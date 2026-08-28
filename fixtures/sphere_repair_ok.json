@@ -1,0 +1,7 @@
+{
+  "id": "sphere_repair_ok",
+  "keywords": ["ball", "four"],
+  "example_prompt": "Make a red ball four units in radius.",
+  "repair_fixture": null,
+  "response": "{\n  \"objects\": [\n    { \"id\": \"s1\", \"type\": \"sphere\", \"dimensions\": { \"radius\": 4 }, \"color\": \"red\" }\n  ]\n}"
+}

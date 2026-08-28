@@ -1,0 +1,7 @@
+{
+  "id": "aligned_layout_combo",
+  "keywords": ["reference", "cones"],
+  "example_prompt": "Align a row of five cones with a reference cylinder on the x axis.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"cone\",\"type\":\"cone\",\"dimensions\":{\"radius\":0.5,\"height\":1.5}},{\"id\":\"post2\",\"type\":\"cylinder\",\"dimensions\":{\"radius\":0.5,\"height\":4}}],\"layouts\":[{\"id\":\"row3\",\"kind\":\"linear\",\"member\":\"cone\",\"count\":5,\"params\":{\"spacing\":0.5,\"direction\":\"+x\"}}],\"constraints\":[{\"type\":\"aligned_with\",\"subject\":\"row3\",\"reference\":\"post2\",\"axis\":\"x\"}]}"
+}

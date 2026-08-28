@@ -1,0 +1,7 @@
+{
+  "id": "sphere_at_origin",
+  "keywords": ["sphere", "radius", "origin"],
+  "example_prompt": "Create a sphere of radius 5 at the origin.",
+  "repair_fixture": null,
+  "response": "{\n  \"objects\": [\n    { \"id\": \"s1\", \"type\": \"sphere\", \"dimensions\": { \"radius\": 5 } }\n  ]\n}"
+}

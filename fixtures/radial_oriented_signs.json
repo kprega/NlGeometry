@@ -1,0 +1,7 @@
+{
+  "id": "radial_oriented_signs",
+  "keywords": ["rotated", "outward", "degrees"],
+  "example_prompt": "Arrange 4 boxes in a circle of radius 5, each rotated to face outward, starting at 45 degrees.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"b\",\"type\":\"box\",\"dimensions\":{\"x\":1,\"y\":0.2,\"z\":2}}],\"layouts\":[{\"id\":\"signs\",\"kind\":\"radial\",\"member\":\"b\",\"count\":4,\"params\":{\"radius\":5,\"start_angle_deg\":45,\"orient_radial\":true}}]}"
+}

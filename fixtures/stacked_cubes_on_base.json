@@ -1,0 +1,7 @@
+{
+  "id": "stacked_cubes_on_base",
+  "keywords": ["stack", "decreasing", "base"],
+  "example_prompt": "Stack five cubes of decreasing size on top of a wide base.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"base\",\"type\":\"box\",\"dimensions\":{\"x\":8,\"y\":8,\"z\":1},\"color\":\"gray\"},{\"id\":\"cube\",\"type\":\"box\",\"dimensions\":{\"x\":3,\"y\":3,\"z\":3}}],\"layouts\":[{\"id\":\"tower\",\"kind\":\"stacked\",\"member\":\"cube\",\"count\":5,\"params\":{\"scale\":0.8}}],\"constraints\":[{\"type\":\"on_top_of\",\"subject\":\"tower\",\"reference\":\"base\"}]}"
+}

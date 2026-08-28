@@ -1,0 +1,7 @@
+{
+  "id": "cone_on_cylinder",
+  "keywords": ["cone", "cylinder", "cone on top"],
+  "example_prompt": "Place a cone on top of a cylinder.",
+  "repair_fixture": null,
+  "response": "{\n  \"objects\": [\n    { \"id\": \"cyl\", \"type\": \"cylinder\", \"dimensions\": { \"radius\": 2, \"height\": 4 } },\n    { \"id\": \"cone1\", \"type\": \"cone\", \"dimensions\": { \"radius\": 2, \"height\": 3 } }\n  ],\n  \"constraints\": [\n    { \"type\": \"on_top_of\", \"subject\": \"cone1\", \"reference\": \"cyl\" }\n  ]\n}"
+}

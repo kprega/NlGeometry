@@ -1,0 +1,7 @@
+{
+  "id": "grid_red_cubes_spacing",
+  "keywords": ["grid", "red", "cubes", "spacing"],
+  "example_prompt": "Make a 3x3 grid of red cubes with 2 units of spacing.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"cube\",\"type\":\"box\",\"dimensions\":{\"x\":1,\"y\":1,\"z\":1},\"color\":\"red\"}],\"layouts\":[{\"id\":\"grid1\",\"kind\":\"grid\",\"member\":\"cube\",\"count\":9,\"params\":{\"rows\":3,\"cols\":3,\"spacing_x\":2,\"spacing_y\":2}}]}"
+}

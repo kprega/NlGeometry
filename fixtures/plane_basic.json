@@ -1,0 +1,7 @@
+{
+  "id": "plane_basic",
+  "keywords": ["plane", "flat plane"],
+  "example_prompt": "Create a flat plane 10 by 6 units.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"p1\",\"type\":\"plane\",\"dimensions\":{\"x\":10,\"y\":6}}]}"
+}

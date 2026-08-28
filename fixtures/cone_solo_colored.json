@@ -1,0 +1,7 @@
+{
+  "id": "cone_solo_colored",
+  "keywords": ["cone", "green", "height"],
+  "example_prompt": "Create a green cone with radius 2 and height 5.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"c1\",\"type\":\"cone\",\"dimensions\":{\"radius\":2,\"height\":5},\"color\":\"green\"}]}"
+}

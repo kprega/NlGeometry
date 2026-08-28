@@ -1,0 +1,7 @@
+{
+  "id": "simple_table",
+  "keywords": ["table", "cylinders", "vertical cylinders", "wide flat box"],
+  "example_prompt": "Build a simple table: a wide flat box on top of four vertical cylinders arranged as a grid.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"top\",\"type\":\"box\",\"dimensions\":{\"x\":10,\"y\":6,\"z\":0.5},\"color\":\"gray\"},{\"id\":\"leg\",\"type\":\"cylinder\",\"dimensions\":{\"radius\":0.3,\"height\":4}}],\"layouts\":[{\"id\":\"legs\",\"kind\":\"grid\",\"member\":\"leg\",\"count\":4,\"params\":{\"rows\":2,\"cols\":2,\"spacing_x\":8,\"spacing_y\":4}}],\"constraints\":[{\"type\":\"on_top_of\",\"subject\":\"top\",\"reference\":\"legs\"}]}"
+}

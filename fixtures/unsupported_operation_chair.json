@@ -1,0 +1,7 @@
+{
+  "id": "unsupported_operation_chair",
+  "keywords": ["chair"],
+  "example_prompt": "Build a chair.",
+  "repair_fixture": null,
+  "response": "{\n  \"unsupported_request\": \"A chair is a freeform composition outside the supported primitive set (sphere, box, cylinder, cone, plane).\"\n}"
+}

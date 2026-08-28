@@ -1,0 +1,7 @@
+{
+  "id": "sphere_inside_box",
+  "keywords": ["inside", "sphere", "small sphere"],
+  "example_prompt": "Place a small sphere inside a large box.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"outer\",\"type\":\"box\",\"dimensions\":{\"x\":10,\"y\":10,\"z\":10}},{\"id\":\"inner\",\"type\":\"sphere\",\"dimensions\":{\"radius\":2}}],\"constraints\":[{\"type\":\"inside\",\"subject\":\"inner\",\"reference\":\"outer\"}]}"
+}

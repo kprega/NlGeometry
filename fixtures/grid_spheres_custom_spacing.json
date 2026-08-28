@@ -1,0 +1,7 @@
+{
+  "id": "grid_spheres_custom_spacing",
+  "keywords": ["horizontal spacing", "vertical spacing"],
+  "example_prompt": "Make a 2x4 grid of spheres with 3 units of horizontal spacing and 1 unit of vertical spacing.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"s\",\"type\":\"sphere\",\"dimensions\":{\"radius\":0.5}}],\"layouts\":[{\"id\":\"grid2\",\"kind\":\"grid\",\"member\":\"s\",\"count\":8,\"params\":{\"rows\":2,\"cols\":4,\"spacing_x\":3,\"spacing_y\":1}}]}"
+}

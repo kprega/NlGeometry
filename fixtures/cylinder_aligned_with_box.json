@@ -1,0 +1,7 @@
+{
+  "id": "cylinder_aligned_with_box",
+  "keywords": ["cylinder post", "marker", "post"],
+  "example_prompt": "Align a marker box with a cylinder post on the z axis.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"post\",\"type\":\"cylinder\",\"dimensions\":{\"radius\":1,\"height\":5}},{\"id\":\"marker\",\"type\":\"box\",\"dimensions\":{\"x\":1,\"y\":1,\"z\":1}}],\"constraints\":[{\"type\":\"aligned_with\",\"subject\":\"marker\",\"reference\":\"post\",\"axis\":\"z\"}]}"
+}

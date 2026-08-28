@@ -1,0 +1,7 @@
+{
+  "id": "radial_cones_no_orient",
+  "keywords": ["cones", "orientation"],
+  "example_prompt": "Arrange 8 cones in a circle of radius 6 without orientation.",
+  "repair_fixture": null,
+  "response": "{\"objects\":[{\"id\":\"c\",\"type\":\"cone\",\"dimensions\":{\"radius\":1,\"height\":2}}],\"layouts\":[{\"id\":\"ring2\",\"kind\":\"radial\",\"member\":\"c\",\"count\":8,\"params\":{\"radius\":6}}]}"
+}

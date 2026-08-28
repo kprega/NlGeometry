@@ -1,0 +1,7 @@
+{
+  "id": "malformed_unterminated_string",
+  "keywords": ["red", "sphere", "radius"],
+  "example_prompt": "Create a red sphere with radius 4.",
+  "repair_fixture": "sphere_repair_ok",
+  "response": "Sure, here's the scene:\n```json\n{\n  \"objects\": [\n    { \"id\": \"s1\", \"type\": \"sphere\", \"dimensions\": { \"radius\": 4, \"color\": \"red }\n  ]\n}\n```\nLet me know if you'd like changes!"
+}
